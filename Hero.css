@@ -1,0 +1,29 @@
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #1d1d1f, #e63946);
+}
+
+.hero_title {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero_text {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero_button {
+  padding: 14px 40px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: var(--color-main);
+  font-weight: bold;
+}
+
+.hero_button:hover {
+  background: var(--color-light);
+}

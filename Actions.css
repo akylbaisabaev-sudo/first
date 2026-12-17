@@ -1,0 +1,26 @@
+.actions {
+  padding: 60px 40px;
+  text-align: center;
+  background: white;
+}
+
+.actions_buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.actions_buttons button {
+  padding: 12px 24px;
+  border: 2px solid var(--color-main);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-main);
+}
+
+.actions_buttons button:hover {
+  background: var(--color-main);
+  color: white;
+}
